@@ -1,0 +1,299 @@
+@import "tailwindcss";
+@import "tw-animate-css";
+@import "shadcn/tailwind.css";
+
+@custom-variant dark (&:is(.dark *));
+
+@theme inline {
+  --font-sans: var(--font-archivo);
+  --font-heading: var(--font-archivo);
+  --font-label: var(--font-sora);
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-card: var(--card);
+  --color-card-foreground: var(--foreground);
+  --color-popover: var(--card);
+  --color-popover-foreground: var(--foreground);
+  --color-primary: var(--primary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-secondary: var(--fill);
+  --color-secondary-foreground: var(--foreground);
+  --color-muted: var(--fill);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-accent: var(--fill);
+  --color-accent-foreground: var(--foreground);
+  --color-destructive: var(--destructive);
+  --color-border: var(--border);
+  --color-input: var(--border-strong);
+  --color-ring: var(--ring);
+  --color-deep: var(--deep);
+  --color-fill: var(--fill);
+  --color-dim: var(--dim);
+  --color-heading: var(--heading);
+  --color-blue: var(--blue-ink);
+  --color-pink: var(--pink-ink);
+  --color-violet: var(--violet-ink);
+  --color-line: var(--border);
+  --color-line-strong: var(--border-strong);
+  --color-success: var(--success);
+  --radius-sm: calc(var(--radius) * 0.6);
+  --radius-md: calc(var(--radius) * 0.8);
+  --radius-lg: var(--radius);
+  --radius-xl: calc(var(--radius) * 1.2);
+  --radius-2xl: calc(var(--radius) * 1.8);
+  --animate-marquee: marquee 40s linear infinite;
+}
+
+:root {
+  --radius: 0.625rem;
+  --background: #f6f6fb;
+  --deep: #ecebf5;
+  --card: #ffffff;
+  --foreground: #15142a;
+  --heading: #0b0a18;
+  --muted-foreground: #4e4d66;
+  --dim: #5e5d75;
+  --primary: #0b0a18;
+  --primary-foreground: #ffffff;
+  --fill: rgb(11 10 24 / 0.045);
+  --border: rgb(11 10 24 / 0.1);
+  --border-strong: rgb(11 10 24 / 0.18);
+  --ring: #2f64d6;
+  --destructive: #b91c1c;
+  --success: #15803d;
+  --blue-ink: #2f64d6;
+  --pink-ink: #be2a47;
+  --violet-ink: #6a3fd6;
+  --grad-text: linear-gradient(90deg, #2556c4, #6a3bd9 50%, #b8213f);
+  --tone-blue: rgb(76 141 255 / 0.14);
+  --tone-violet: rgb(155 107 255 / 0.12);
+  --tone-pink: rgb(255 77 106 / 0.1);
+  --edge: linear-gradient(135deg, rgb(76 141 255 / 0.6), rgb(155 107 255 / 0.4) 45%, rgb(255 77 106 / 0.6));
+  --bolt-opacity: 0.4;
+  --nav-bg: rgb(246 246 251 / 0.84);
+}
+
+.dark {
+  --background: #0b0a18;
+  --deep: #08070f;
+  --card: #13121f;
+  --foreground: #f2f1f7;
+  --heading: #ffffff;
+  --muted-foreground: #b9b8ca;
+  --dim: #9a99b0;
+  --primary: #f2f1f7;
+  --primary-foreground: #05050b;
+  --fill: rgb(255 255 255 / 0.045);
+  --border: rgb(255 255 255 / 0.09);
+  --border-strong: rgb(255 255 255 / 0.18);
+  --ring: #8db8ff;
+  --destructive: #ff8a8a;
+  --success: #5bd69b;
+  --blue-ink: #8db8ff;
+  --pink-ink: #ff7a90;
+  --violet-ink: #bda4ff;
+  --grad-text: linear-gradient(90deg, #8db8ff, #bda4ff 50%, #ff7a90);
+  --tone-blue: rgb(76 141 255 / 0.17);
+  --tone-violet: rgb(155 107 255 / 0.14);
+  --tone-pink: rgb(255 77 106 / 0.13);
+  --edge: linear-gradient(135deg, rgb(141 184 255 / 0.7), rgb(155 107 255 / 0.45) 45%, rgb(255 122 144 / 0.7));
+  --bolt-opacity: 1;
+  --nav-bg: rgb(11 10 24 / 0.8);
+}
+
+@layer base {
+  * {
+    @apply border-border outline-ring/50;
+  }
+  html {
+    @apply font-sans;
+    scroll-padding-top: 96px;
+  }
+  body {
+    @apply bg-background text-foreground;
+  }
+  :focus-visible {
+    outline: 2px solid var(--ring);
+    outline-offset: 3px;
+  }
+  @media (prefers-reduced-motion: no-preference) {
+    html {
+      scroll-behavior: smooth;
+    }
+  }
+}
+
+@layer components {
+  .shell {
+    @apply mx-auto w-full max-w-[1400px] px-5 sm:px-10;
+  }
+  .section {
+    padding-block: clamp(56px, 6.7vw, 96px);
+  }
+  .display {
+    @apply text-heading font-semibold text-balance;
+    font-size: clamp(40px, min(5.8vw, 9.6svh), 86px);
+    line-height: 1.02;
+    letter-spacing: -0.045em;
+  }
+  .h1 {
+    @apply text-heading font-bold text-balance;
+    font-size: clamp(34px, 3.8vw, 52px);
+    line-height: 1.04;
+    letter-spacing: -0.04em;
+  }
+  .h2 {
+    @apply text-heading font-bold text-balance;
+    font-size: clamp(30px, 3.4vw, 46px);
+    line-height: 1.06;
+    letter-spacing: -0.035em;
+  }
+  .grad {
+    background: var(--grad-text);
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+    padding-bottom: 0.08em;
+  }
+  .lead {
+    @apply text-muted-foreground text-lg leading-relaxed;
+  }
+
+  /* Surface with a gradient hairline that brightens on hover. */
+  .panel {
+    @apply bg-card relative rounded-2xl border;
+  }
+  .panel::before {
+    content: "";
+    position: absolute;
+    inset: -1px;
+    border-radius: inherit;
+    padding: 1px;
+    background: var(--edge);
+    mask:
+      linear-gradient(#000 0 0) content-box exclude,
+      linear-gradient(#000 0 0);
+    opacity: 0.3;
+    transition: opacity 0.3s;
+    pointer-events: none;
+  }
+  .panel[data-active="true"]::before,
+  a.panel:hover::before,
+  a.panel:focus-visible::before {
+    opacity: 1;
+  }
+  a.panel {
+    transition:
+      transform 0.35s cubic-bezier(0.16, 1, 0.3, 1),
+      box-shadow 0.35s;
+  }
+  a.panel:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 18px 44px -20px rgb(76 141 255 / 0.45);
+  }
+
+  .glow-tr {
+    background:
+      radial-gradient(50% 60% at 85% 0%, var(--tone-blue), transparent 70%),
+      radial-gradient(40% 50% at 0% 20%, var(--tone-pink), transparent 70%);
+  }
+  .glow-center {
+    background: radial-gradient(50% 45% at 50% 0%, var(--tone-blue), transparent 70%);
+  }
+  .glow-horizon {
+    background:
+      radial-gradient(50% 70% at 30% 100%, var(--tone-blue), transparent 70%),
+      radial-gradient(45% 60% at 78% 100%, var(--tone-pink), transparent 70%),
+      radial-gradient(40% 60% at 55% 110%, var(--tone-violet), transparent 70%);
+  }
+}
+
+.ambient {
+  position: fixed;
+  inset: 0;
+  z-index: -1;
+  pointer-events: none;
+  background:
+    radial-gradient(60vmax circle at 8% 12%, var(--tone-blue), transparent 60%),
+    radial-gradient(60vmax circle at 92% 38%, var(--tone-pink), transparent 60%),
+    radial-gradient(60vmax circle at 50% 110%, var(--tone-violet), transparent 60%);
+  opacity: 0.75;
+}
+
+@keyframes marquee {
+  to {
+    transform: translateX(-50%);
+  }
+}
+@keyframes bolt-glow {
+  0%,
+  100% {
+    opacity: 0.45;
+  }
+  50% {
+    opacity: 0.9;
+  }
+}
+@keyframes bolt-flicker {
+  0%,
+  100%,
+  46%,
+  54% {
+    opacity: 0.8;
+  }
+  48% {
+    opacity: 0.45;
+  }
+  50% {
+    opacity: 1;
+  }
+}
+@keyframes rise {
+  from {
+    opacity: 0;
+    transform: translateY(24px);
+  }
+}
+@keyframes timer {
+  from {
+    transform: scaleX(0);
+  }
+}
+
+.bolt-glow {
+  opacity: 0.7;
+}
+.bolt-core {
+  opacity: 0.8;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .bolt-glow {
+    animation: bolt-glow 5.2s ease-in-out infinite;
+  }
+  .bolt-core {
+    animation: bolt-flicker 7.3s linear infinite;
+  }
+  .enter {
+    animation: rise 0.8s cubic-bezier(0.16, 1, 0.3, 1) backwards;
+    animation-delay: calc(var(--i, 0) * 110ms);
+  }
+  @supports (animation-timeline: view()) {
+    .reveal {
+      animation: rise linear backwards;
+      animation-timeline: view();
+      animation-range: entry 0% entry 45%;
+    }
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .animate-marquee {
+    animation: none;
+  }
+}
+
+@media print {
+  .no-print {
+    display: none !important;
+  }
+}

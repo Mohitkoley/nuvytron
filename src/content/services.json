@@ -1,0 +1,1097 @@
+[
+  {
+    "slug": "seo",
+    "group": "IT Strategy & Growth",
+    "title": "Search Engine Optimization",
+    "label": "Search Engine Optimization",
+    "summary": "Dominate search results with data-driven SEO strategies. We optimize every aspect of your online presence to drive organic traffic and qualified leads.",
+    "includes": [
+      "Comprehensive keyword research & strategy",
+      "On-page SEO optimization",
+      "Technical SEO audits & fixes",
+      "Link building & outreach campaigns",
+      "Local SEO & Google Business Profile",
+      "Content strategy & optimization",
+      "Monthly ranking & traffic reports",
+      "Competitor analysis & gap identification"
+    ],
+    "benefits": [
+      {
+        "title": "Sustainable Growth",
+        "body": "Unlike paid ads, SEO delivers compounding results that grow over time, reducing your cost per acquisition month after month."
+      },
+      {
+        "title": "Higher Trust & Authority",
+        "body": "Ranking organically builds credibility with your audience. 75% of users never scroll past the first page of search results."
+      },
+      {
+        "title": "Full Transparency",
+        "body": "Monthly reports with clear KPIs — rankings, traffic, conversions. You always know exactly what you're getting."
+      }
+    ]
+  },
+  {
+    "slug": "social-media-marketing",
+    "group": "IT Strategy & Growth",
+    "title": "Social Media Marketing",
+    "label": "Social Media Marketing",
+    "summary": "Expand your brand with data-driven strategies, engaging content, and targeted ads. Let's grow your audience and drive real results!",
+    "includes": [
+      "Social media strategy & content calendar",
+      "Community management & engagement",
+      "Paid social advertising (Meta, TikTok, LinkedIn)",
+      "Influencer marketing partnerships",
+      "Social media analytics & reporting",
+      "Brand voice development",
+      "Video content creation & reels",
+      "Social commerce integration"
+    ],
+    "benefits": [
+      {
+        "title": "Brand Awareness at Scale",
+        "body": "Reach millions of potential customers where they spend their time — social platforms account for 2.5+ hours of daily usage."
+      },
+      {
+        "title": "Engaged Community",
+        "body": "Build a loyal following that advocates for your brand. Engaged communities drive 6x higher conversion rates."
+      },
+      {
+        "title": "Data-Driven Targeting",
+        "body": "Precision audience targeting ensures your budget reaches the right people at the right time with the right message."
+      }
+    ]
+  },
+  {
+    "slug": "content-marketing",
+    "group": "IT Strategy & Growth",
+    "title": "Content Marketing",
+    "label": "Content Marketing",
+    "summary": "Attract, engage, and convert your target audience with compelling content strategies that establish thought leadership and drive organic growth.",
+    "includes": [
+      "Content strategy & editorial planning",
+      "Blog writing & SEO articles",
+      "Whitepapers & case studies",
+      "Email newsletter campaigns",
+      "Infographic design & visual content",
+      "Video scripting & production",
+      "Content distribution & promotion",
+      "Performance tracking & optimization"
+    ],
+    "benefits": [
+      {
+        "title": "Thought Leadership",
+        "body": "Position your brand as an industry authority with expert content that builds trust and credibility with your audience."
+      },
+      {
+        "title": "Lead Generation Engine",
+        "body": "Quality content generates 3x more leads than traditional marketing while costing 62% less."
+      },
+      {
+        "title": "Evergreen Assets",
+        "body": "Well-crafted content continues to drive traffic and leads for months and years after publication."
+      }
+    ]
+  },
+  {
+    "slug": "email-marketing",
+    "group": "IT Strategy & Growth",
+    "title": "Email Marketing",
+    "label": "Email Marketing",
+    "summary": "Nurture leads and drive conversions with personalized email campaigns that deliver the right message at the right time.",
+    "includes": [
+      "Email strategy & automation flows",
+      "Newsletter design & copywriting",
+      "Drip campaign setup & optimization",
+      "List segmentation & personalization",
+      "A/B testing & performance analysis",
+      "Lead nurturing sequences",
+      "E-commerce email automation",
+      "Deliverability optimization"
+    ],
+    "benefits": [
+      {
+        "title": "Highest ROI Channel",
+        "body": "Email marketing delivers an average ROI of $42 for every $1 spent — making it the most cost-effective marketing channel."
+      },
+      {
+        "title": "Direct Access",
+        "body": "Own your audience relationship. Unlike social media, email gives you direct, algorithm-free access to your customers."
+      },
+      {
+        "title": "Automated Revenue",
+        "body": "Set up automated flows that generate revenue 24/7 — from welcome sequences to abandoned cart recovery."
+      }
+    ]
+  },
+  {
+    "slug": "ppc",
+    "group": "IT Strategy & Growth",
+    "title": "Pay Per Click",
+    "label": "Pay per Click",
+    "summary": "Maximize your ad spend with expertly managed PPC campaigns across Google Ads, Bing, and display networks. Every click counts.",
+    "includes": [
+      "Google Ads campaign management",
+      "Bing Ads setup & optimization",
+      "Display & remarketing campaigns",
+      "Shopping & Performance Max campaigns",
+      "Landing page optimization",
+      "Bid strategy & budget management",
+      "Conversion tracking setup",
+      "Weekly performance reporting"
+    ],
+    "benefits": [
+      {
+        "title": "Instant Visibility",
+        "body": "Get your brand in front of high-intent buyers immediately. PPC delivers results from day one, not months later."
+      },
+      {
+        "title": "Precise Targeting",
+        "body": "Reach users actively searching for your products or services with keyword, demographic, and behavioral targeting."
+      },
+      {
+        "title": "Scalable Results",
+        "body": "Proven campaigns can be scaled predictably — double your budget, double your leads with optimized account structures."
+      }
+    ]
+  },
+  {
+    "slug": "ecommerce-erp-integration",
+    "group": "Web & Mobile Development",
+    "title": "Ecommerce & ERP Integration",
+    "label": "Ecommerce & ERP Integration",
+    "summary": "Seamlessly connect your ecommerce platform with ERP systems for unified inventory, order management, and financial reporting.",
+    "includes": [
+      "Shopify, WooCommerce & Magento ERP integration",
+      "Real-time inventory synchronization",
+      "Automated order processing workflows",
+      "Financial data consolidation",
+      "Multi-channel sales integration",
+      "Custom API development & middleware",
+      "Data migration & system setup",
+      "Ongoing monitoring & support"
+    ],
+    "benefits": [
+      {
+        "title": "Unified Operations",
+        "body": "Eliminate manual data entry and sync your ecommerce and ERP systems for a single source of truth."
+      },
+      {
+        "title": "Real-Time Accuracy",
+        "body": "Inventory levels, orders, and financials update instantly across all platforms — no more overselling."
+      },
+      {
+        "title": "Scalable Architecture",
+        "body": "Built to handle growing product catalogs and order volumes without performance degradation."
+      }
+    ]
+  },
+  {
+    "slug": "pwa-development",
+    "group": "Web & Mobile Development",
+    "title": "Progressive Web Application (PWA) Development",
+    "label": "Progressive Web Application (PWA) Development",
+    "summary": "Build fast, reliable, and installable web applications that work offline and deliver native-like experiences across all devices.",
+    "includes": [
+      "Offline-first architecture design",
+      "Service worker implementation",
+      "Push notification integration",
+      "App manifest & installability",
+      "Performance optimization & caching",
+      "Responsive design across devices",
+      "Background sync & data persistence",
+      "Cross-browser compatibility testing"
+    ],
+    "benefits": [
+      {
+        "title": "Native-Like Experience",
+        "body": "PWAs load instantly, work offline, and feel like native apps — without the App Store friction."
+      },
+      {
+        "title": "Lower Development Cost",
+        "body": "One codebase serves all platforms — web, mobile, and desktop — reducing development and maintenance costs by 60%."
+      },
+      {
+        "title": "Higher Engagement",
+        "body": "Push notifications and home screen installation drive 3x more engagement than traditional websites."
+      }
+    ]
+  },
+  {
+    "slug": "mpa-development",
+    "group": "Web & Mobile Development",
+    "title": "Multi-Page Application (MPA) Development",
+    "label": "Multi-Page Application (MPA) Development",
+    "summary": "Traditional multi-page websites optimized for SEO, performance, and content-heavy businesses that need strong search visibility.",
+    "includes": [
+      "SEO-optimized page architecture",
+      "Server-side rendering (SSR)",
+      "Content management system integration",
+      "Dynamic routing & navigation",
+      "Form handling & data processing",
+      "Analytics & tracking integration",
+      "Accessibility compliance (WCAG)",
+      "Performance optimization & CDN setup"
+    ],
+    "benefits": [
+      {
+        "title": "SEO Powerhouse",
+        "body": "Each page is individually indexed and optimized, giving you maximum search engine visibility."
+      },
+      {
+        "title": "Content Scalability",
+        "body": "Perfect for content-heavy sites — blogs, news portals, and corporate websites with hundreds of pages."
+      },
+      {
+        "title": "Proven Architecture",
+        "body": "Battle-tested approach that works reliably across all browsers and devices with predictable behavior."
+      }
+    ]
+  },
+  {
+    "slug": "cms-development",
+    "group": "Web & Mobile Development",
+    "title": "Custom Content Management System (CMS) Development",
+    "label": "Custom Content Management System (CMS) Development",
+    "summary": "Bespoke CMS solutions tailored to your workflow. Manage content effortlessly with intuitive admin panels and flexible content models.",
+    "includes": [
+      "Custom admin dashboard development",
+      "Flexible content modeling & schemas",
+      "Role-based access control",
+      "Media library & asset management",
+      "API-first headless CMS architecture",
+      "Workflow & approval processes",
+      "Multi-language & localization support",
+      "Integration with third-party services"
+    ],
+    "benefits": [
+      {
+        "title": "Your Workflow, Your CMS",
+        "body": "Unlike off-the-shelf solutions, a custom CMS is built around your team's exact content management needs."
+      },
+      {
+        "title": "Complete Control",
+        "body": "Own your platform entirely — no plugin conflicts, no forced updates, no vendor lock-in."
+      },
+      {
+        "title": "Future-Proof",
+        "body": "Headless architecture lets you serve content to websites, apps, and IoT devices from a single source."
+      }
+    ]
+  },
+  {
+    "slug": "spa-development",
+    "group": "Web & Mobile Development",
+    "title": "Single Page Application (SPA) Development",
+    "label": "Single Page Application (SPA) Development",
+    "summary": "Lightning-fast single page applications with seamless navigation, real-time updates, and rich interactive experiences.",
+    "includes": [
+      "React, Vue, or Angular development",
+      "Client-side routing & state management",
+      "Real-time data synchronization",
+      "RESTful & GraphQL API integration",
+      "Authentication & authorization",
+      "Lazy loading & code splitting",
+      "Unit & integration testing",
+      "CI/CD pipeline setup"
+    ],
+    "benefits": [
+      {
+        "title": "Blazing Fast UX",
+        "body": "No page reloads — content updates instantly, delivering a fluid, app-like experience users love."
+      },
+      {
+        "title": "Rich Interactivity",
+        "body": "Build complex dashboards, real-time collaboration tools, and interactive features that feel native."
+      },
+      {
+        "title": "Modern Architecture",
+        "body": "Component-based architecture enables rapid development, easy testing, and long-term maintainability."
+      }
+    ]
+  },
+  {
+    "slug": "web-app-development",
+    "group": "Application Development",
+    "title": "Web Application Development",
+    "label": "Web Application Development",
+    "summary": "Custom web applications built with modern frameworks and scalable architectures to power your business processes.",
+    "includes": [
+      "Full-stack web application development",
+      "Cloud-native architecture design",
+      "Database design & optimization",
+      "User authentication & security",
+      "Third-party API integrations",
+      "Real-time features (WebSockets)",
+      "Automated testing & QA",
+      "Deployment & DevOps setup"
+    ],
+    "benefits": [
+      {
+        "title": "Tailored Solutions",
+        "body": "Custom-built to solve your specific business challenges — no compromises, no workarounds."
+      },
+      {
+        "title": "Scalable Infrastructure",
+        "body": "Cloud-native architecture that grows with your business from 100 to 1,000,000+ users."
+      },
+      {
+        "title": "Rapid Delivery",
+        "body": "Agile development with 2-week sprints ensures fast time-to-market with regular progress demos."
+      }
+    ]
+  },
+  {
+    "slug": "uiux-design-apps",
+    "group": "Application Development",
+    "title": "UI/UX Design for Apps",
+    "label": "UI/UX Design for Apps",
+    "summary": "User-centered design that combines stunning visuals with intuitive interactions. We create app experiences users love.",
+    "includes": [
+      "User research & persona development",
+      "Wireframing & interactive prototyping",
+      "Visual design & brand integration",
+      "Usability testing & iteration",
+      "Design system creation",
+      "Interaction design & micro-animations",
+      "Accessibility design (WCAG compliance)",
+      "Design handoff & developer collaboration"
+    ],
+    "benefits": [
+      {
+        "title": "User-First Approach",
+        "body": "Every design decision is backed by user research, ensuring your app solves real problems intuitively."
+      },
+      {
+        "title": "Higher Retention",
+        "body": "Well-designed apps see 200% higher retention rates. Great UX turns first-time users into loyal customers."
+      },
+      {
+        "title": "Faster Development",
+        "body": "Detailed prototypes and design systems reduce development time by 30% and eliminate costly revisions."
+      }
+    ]
+  },
+  {
+    "slug": "app-development",
+    "group": "Application Development",
+    "title": "Application Development",
+    "label": "Application Development",
+    "summary": "From MVPs to enterprise-grade applications, we build performant mobile and web apps using cutting-edge technology.",
+    "includes": [
+      "iOS & Android mobile app development",
+      "Cross-platform solutions (React Native, Flutter)",
+      "API design & backend development",
+      "UI/UX design & user research",
+      "App store optimization (ASO)",
+      "Quality assurance & testing",
+      "Cloud deployment & DevOps",
+      "Post-launch maintenance & updates"
+    ],
+    "benefits": [
+      {
+        "title": "Native Experience",
+        "body": "Deliver smooth, native-like performance across all platforms with optimized, user-tested interfaces."
+      },
+      {
+        "title": "Agile Development",
+        "body": "Iterative sprints with regular demos ensure you always see progress and can pivot based on user feedback."
+      },
+      {
+        "title": "End-to-End Support",
+        "body": "From concept to App Store — we handle design, development, testing, deployment, and ongoing support."
+      }
+    ]
+  },
+  {
+    "slug": "ecommerce-app-development",
+    "group": "Application Development",
+    "title": "E-Commerce Application Development",
+    "label": "E-Commerce Application Development",
+    "summary": "Custom e-commerce applications with seamless shopping experiences, secure payments, and powerful inventory management.",
+    "includes": [
+      "Custom shopping cart & checkout flows",
+      "Payment gateway integration (Stripe, PayPal)",
+      "Product catalog & inventory management",
+      "Order tracking & fulfillment automation",
+      "Customer account & wishlist features",
+      "Search & filtering optimization",
+      "Mobile-optimized shopping experience",
+      "Analytics & conversion tracking"
+    ],
+    "benefits": [
+      {
+        "title": "Conversion Optimized",
+        "body": "Every step of the purchase journey is designed to minimize friction and maximize completed orders."
+      },
+      {
+        "title": "Secure Transactions",
+        "body": "PCI-compliant payment processing with fraud detection keeps your customers' data safe."
+      },
+      {
+        "title": "Scalable Commerce",
+        "body": "Handle flash sales, seasonal spikes, and growing catalogs without downtime or performance issues."
+      }
+    ]
+  },
+  {
+    "slug": "app-maintenance-support",
+    "group": "Application Development",
+    "title": "App Maintenance & Support",
+    "label": "App Maintenance & Support",
+    "summary": "Keep your applications running smoothly with proactive maintenance, performance monitoring, and dedicated support.",
+    "includes": [
+      "24/7 application monitoring",
+      "Bug fixes & issue resolution",
+      "Performance optimization",
+      "Security patches & updates",
+      "Feature enhancements & upgrades",
+      "Database maintenance & backups",
+      "Third-party integration updates",
+      "Monthly health reports & recommendations"
+    ],
+    "benefits": [
+      {
+        "title": "Zero Downtime",
+        "body": "Proactive monitoring catches issues before they impact users, maintaining 99.9%+ uptime."
+      },
+      {
+        "title": "Cost Efficiency",
+        "body": "Ongoing maintenance costs 5x less than emergency fixes. Prevent problems instead of reacting to them."
+      },
+      {
+        "title": "Continuous Improvement",
+        "body": "Regular updates and enhancements keep your app competitive and aligned with user expectations."
+      }
+    ]
+  },
+  {
+    "slug": "publishing",
+    "group": "Ebook Services",
+    "title": "Publishing",
+    "label": "Publishing",
+    "summary": "End-to-end publishing services to bring your book to market. From formatting to distribution across major platforms.",
+    "includes": [
+      "Manuscript formatting (print & digital)",
+      "ISBN registration & setup",
+      "Amazon KDP & IngramSpark publishing",
+      "Multi-platform distribution",
+      "Print-on-demand setup",
+      "eBook conversion (ePub, MOBI, PDF)",
+      "Metadata optimization for discoverability",
+      "Author platform setup & branding"
+    ],
+    "benefits": [
+      {
+        "title": "Global Distribution",
+        "body": "Get your book on Amazon, Barnes & Noble, Apple Books, and 40+ platforms worldwide."
+      },
+      {
+        "title": "Professional Quality",
+        "body": "Industry-standard formatting ensures your book looks polished on every device and in print."
+      },
+      {
+        "title": "Full Ownership",
+        "body": "You retain 100% of your rights and royalties. We handle the technical side, you keep the profits."
+      }
+    ]
+  },
+  {
+    "slug": "ghostwriting",
+    "group": "Ebook Services",
+    "title": "Ghostwriting",
+    "label": "Ghostwriting",
+    "summary": "Professional ghostwriting services that capture your voice and ideas. We write the book, you take the credit.",
+    "includes": [
+      "Fiction & non-fiction ghostwriting",
+      "Author interviews & research",
+      "Chapter-by-chapter outlining",
+      "Multiple revision rounds",
+      "Consistent voice & tone matching",
+      "Genre-specific expertise",
+      "Confidentiality & NDA agreements",
+      "Timely delivery with milestone tracking"
+    ],
+    "benefits": [
+      {
+        "title": "Your Voice, Our Words",
+        "body": "Expert writers capture your unique voice and perspective — readers will never know you didn't write it yourself."
+      },
+      {
+        "title": "Save Time",
+        "body": "Focus on your business while our writers turn your ideas into a polished, publish-ready manuscript."
+      },
+      {
+        "title": "Proven Process",
+        "body": "Structured collaboration with regular check-ins ensures the final product matches your vision exactly."
+      }
+    ]
+  },
+  {
+    "slug": "book-marketing",
+    "group": "Ebook Services",
+    "title": "Book Marketing",
+    "label": "Book Marketing",
+    "summary": "Strategic book marketing campaigns that build buzz, drive sales, and establish you as an authority in your genre.",
+    "includes": [
+      "Amazon book launch strategy",
+      "Social media marketing campaigns",
+      "Book review outreach & ARC management",
+      "Email marketing for authors",
+      "Amazon Ads & BookBub campaigns",
+      "Author website & landing pages",
+      "Press release & media outreach",
+      "Ongoing promotional strategies"
+    ],
+    "benefits": [
+      {
+        "title": "Bestseller Potential",
+        "body": "Strategic launch campaigns designed to maximize initial sales velocity and chart rankings."
+      },
+      {
+        "title": "Sustained Sales",
+        "body": "Long-term marketing strategies that keep your book selling months and years after launch."
+      },
+      {
+        "title": "Author Brand Building",
+        "body": "Build a recognizable author brand that makes every subsequent book launch easier and more successful."
+      }
+    ]
+  },
+  {
+    "slug": "cover-designing",
+    "group": "Ebook Services",
+    "title": "Cover Designing",
+    "label": "Cover Designing",
+    "summary": "Eye-catching book covers that sell. Professional designs that capture your book's essence and stand out in crowded marketplaces.",
+    "includes": [
+      "Custom cover illustration & design",
+      "Genre-appropriate styling",
+      "Print & digital format versions",
+      "Full wrap cover design (front, spine, back)",
+      "Multiple concept options",
+      "Typography & layout refinement",
+      "3D mockup creation",
+      "Print-ready file delivery"
+    ],
+    "benefits": [
+      {
+        "title": "First Impressions Matter",
+        "body": "Readers judge books by their covers. A professional design increases click-through rates by up to 300%."
+      },
+      {
+        "title": "Genre Expertise",
+        "body": "Our designers understand genre conventions — your cover will attract the right readers instantly."
+      },
+      {
+        "title": "Multi-Format Ready",
+        "body": "Receive files optimized for Amazon thumbnails, print editions, social media, and promotional materials."
+      }
+    ]
+  },
+  {
+    "slug": "audio-book",
+    "group": "Ebook Services",
+    "title": "Audio Book",
+    "label": "Audio Book",
+    "summary": "Professional audiobook production from narration to distribution. Reach the fastest-growing segment of book consumers.",
+    "includes": [
+      "Professional narrator casting",
+      "Studio-quality recording & production",
+      "Audio editing & mastering",
+      "ACX & Audible distribution",
+      "Multi-platform distribution",
+      "Chapter segmentation & proofing",
+      "Sound effects & music integration",
+      "Quality assurance & compliance checks"
+    ],
+    "benefits": [
+      {
+        "title": "Massive Market",
+        "body": "Audiobook revenue grew 25% last year. Tap into a market of 500M+ listeners worldwide."
+      },
+      {
+        "title": "Professional Quality",
+        "body": "Studio-grade production with experienced narrators ensures your audiobook meets platform standards."
+      },
+      {
+        "title": "Passive Revenue",
+        "body": "Once produced, audiobooks generate ongoing royalties across Audible, Apple, Spotify, and more."
+      }
+    ]
+  },
+  {
+    "slug": "book-editing",
+    "group": "Ebook Services",
+    "title": "Book Editing",
+    "label": "Book Editing",
+    "summary": "Professional editing services that polish your manuscript to perfection. From developmental edits to final proofreading.",
+    "includes": [
+      "Developmental editing & story structure",
+      "Line editing & style refinement",
+      "Copy editing & grammar correction",
+      "Proofreading & final review",
+      "Fact-checking & consistency review",
+      "Sensitivity reading",
+      "Formatting & style guide adherence",
+      "Track changes & detailed feedback"
+    ],
+    "benefits": [
+      {
+        "title": "Publication Ready",
+        "body": "Our multi-stage editing process ensures your manuscript meets professional publishing standards."
+      },
+      {
+        "title": "Preserve Your Voice",
+        "body": "Expert editors enhance your writing while maintaining your unique authorial voice and style."
+      },
+      {
+        "title": "Fewer Returns",
+        "body": "Well-edited books receive better reviews, fewer returns, and higher reader satisfaction scores."
+      }
+    ]
+  },
+  {
+    "slug": "amazon",
+    "group": "Ecommerce",
+    "title": "Amazon",
+    "label": "Amazon",
+    "summary": "Dominate the world's largest marketplace with optimized listings, strategic advertising, and full Amazon account management.",
+    "includes": [
+      "Amazon Seller Central account setup",
+      "Product listing optimization (SEO)",
+      "Amazon PPC campaign management",
+      "Brand Registry & A+ Content",
+      "Inventory planning & FBA management",
+      "Review generation strategies",
+      "Competitor analysis & pricing strategy",
+      "Monthly performance reporting"
+    ],
+    "benefits": [
+      {
+        "title": "Marketplace Dominance",
+        "body": "Amazon processes 300M+ active customers. Position your products in front of high-intent buyers."
+      },
+      {
+        "title": "Optimized Listings",
+        "body": "SEO-optimized titles, bullets, and backend keywords ensure maximum visibility in Amazon search results."
+      },
+      {
+        "title": "Profitable Advertising",
+        "body": "Strategic PPC campaigns deliver consistent ROAS while building organic ranking momentum."
+      }
+    ]
+  },
+  {
+    "slug": "ebay",
+    "group": "Ecommerce",
+    "title": "Ebay",
+    "label": "Ebay",
+    "summary": "Maximize your eBay sales with optimized listings, store management, and targeted promotional strategies.",
+    "includes": [
+      "eBay store setup & branding",
+      "Listing optimization & templates",
+      "Promoted Listings management",
+      "Pricing strategy & competitor analysis",
+      "Inventory management & sync",
+      "Customer service & feedback management",
+      "International selling setup",
+      "Performance analytics & reporting"
+    ],
+    "benefits": [
+      {
+        "title": "Global Reach",
+        "body": "eBay operates in 190+ markets with 130M+ active buyers — instant access to a global customer base."
+      },
+      {
+        "title": "Auction & Fixed Price",
+        "body": "Flexible selling formats let you maximize profit through auctions or stable revenue with fixed pricing."
+      },
+      {
+        "title": "Brand Building",
+        "body": "Custom eBay stores with professional branding build buyer trust and drive repeat purchases."
+      }
+    ]
+  },
+  {
+    "slug": "etsy",
+    "group": "Ecommerce",
+    "title": "Etsy",
+    "label": "Etsy",
+    "summary": "Grow your Etsy shop with optimized listings, strategic SEO, and marketing campaigns tailored for handmade and vintage sellers.",
+    "includes": [
+      "Etsy shop setup & optimization",
+      "Listing SEO & keyword research",
+      "Product photography guidance",
+      "Etsy Ads campaign management",
+      "Shop branding & banner design",
+      "Review & customer engagement strategy",
+      "Seasonal promotion planning",
+      "Analytics & performance tracking"
+    ],
+    "benefits": [
+      {
+        "title": "Niche Marketplace",
+        "body": "Etsy's 90M+ active buyers are specifically looking for unique, handmade, and creative products."
+      },
+      {
+        "title": "SEO-Driven Sales",
+        "body": "Etsy's search algorithm rewards optimized listings — our SEO strategies drive consistent organic traffic."
+      },
+      {
+        "title": "Community Building",
+        "body": "Build a loyal customer base that returns for new products and recommends your shop to others."
+      }
+    ]
+  },
+  {
+    "slug": "shopify",
+    "group": "Ecommerce",
+    "title": "Shopify",
+    "label": "Shopify",
+    "summary": "Build, optimize, and scale your Shopify store with custom themes, app integrations, and conversion-focused strategies.",
+    "includes": [
+      "Custom Shopify theme development",
+      "Store setup & product migration",
+      "App integration & customization",
+      "Checkout optimization",
+      "Shopify Plus enterprise solutions",
+      "Multi-currency & international selling",
+      "Email & SMS marketing automation",
+      "Performance optimization & speed"
+    ],
+    "benefits": [
+      {
+        "title": "All-in-One Platform",
+        "body": "Shopify handles hosting, security, and payments — letting you focus on growing your business."
+      },
+      {
+        "title": "Conversion Optimized",
+        "body": "Custom themes and checkout optimization deliver 30%+ higher conversion rates than default setups."
+      },
+      {
+        "title": "Scalable Growth",
+        "body": "From first sale to millions in revenue — Shopify scales with your business, with Shopify Plus for enterprise."
+      }
+    ]
+  },
+  {
+    "slug": "walmart",
+    "group": "Ecommerce",
+    "title": "Walmart",
+    "label": "Walmart",
+    "summary": "Expand to Walmart Marketplace with optimized listings, advertising campaigns, and fulfillment strategies for maximum visibility.",
+    "includes": [
+      "Walmart Seller account setup & approval",
+      "Product listing optimization",
+      "Walmart Sponsored Products campaigns",
+      "Walmart Fulfillment Services (WFS)",
+      "Pricing & Buy Box strategies",
+      "Inventory management & replenishment",
+      "Customer service & returns management",
+      "Performance analytics & reporting"
+    ],
+    "benefits": [
+      {
+        "title": "Untapped Potential",
+        "body": "Walmart Marketplace is growing 70%+ year-over-year with less competition than Amazon."
+      },
+      {
+        "title": "Omnichannel Reach",
+        "body": "Access Walmart's 120M+ weekly shoppers online and in 4,700+ physical store locations."
+      },
+      {
+        "title": "Lower Fees",
+        "body": "Walmart's referral fee structure is often 2-5% lower than Amazon, boosting your profit margins."
+      }
+    ]
+  },
+  {
+    "slug": "ai-chatbot",
+    "group": "AI Automation",
+    "title": "AI Chatbot Automation",
+    "label": "AI Chatbot Automation",
+    "summary": "Intelligent chatbots that handle customer support, qualify leads, and drive conversions 24/7 — powered by advanced AI.",
+    "includes": [
+      "Custom AI chatbot development",
+      "Natural language understanding (NLU)",
+      "Multi-channel deployment (web, WhatsApp, Messenger)",
+      "CRM & helpdesk integration",
+      "Conversation flow design",
+      "Sentiment analysis & escalation",
+      "Analytics & conversation insights",
+      "Continuous training & improvement"
+    ],
+    "benefits": [
+      {
+        "title": "24/7 Support",
+        "body": "Handle unlimited customer inquiries around the clock without adding headcount or shift coverage."
+      },
+      {
+        "title": "Instant Responses",
+        "body": "AI chatbots respond in under 1 second, meeting modern customer expectations for instant service."
+      },
+      {
+        "title": "Cost Reduction",
+        "body": "Automate 70%+ of routine inquiries, reducing support costs by up to 60% while improving satisfaction."
+      }
+    ]
+  },
+  {
+    "slug": "ai-lead-generation",
+    "group": "AI Automation",
+    "title": "AI Lead Generation Automation",
+    "label": "AI Lead Workflow Automation",
+    "summary": "Automate your lead generation pipeline with AI-powered prospecting, scoring, and nurturing that fills your sales funnel 24/7.",
+    "includes": [
+      "AI-powered lead scoring & qualification",
+      "Automated prospecting workflows",
+      "Intent data analysis & targeting",
+      "Multi-channel outreach automation",
+      "CRM integration & sync",
+      "Lead nurturing sequences",
+      "Predictive analytics for conversion",
+      "Performance dashboards & reporting"
+    ],
+    "benefits": [
+      {
+        "title": "Qualified Leads on Autopilot",
+        "body": "AI identifies and scores leads based on behavior and intent, delivering only sales-ready prospects."
+      },
+      {
+        "title": "Higher Conversion Rates",
+        "body": "AI-scored leads convert at 2-3x higher rates than manually qualified leads."
+      },
+      {
+        "title": "Scale Without Hiring",
+        "body": "Automate lead generation processes that would normally require a team of SDRs."
+      }
+    ]
+  },
+  {
+    "slug": "ai-email-automation",
+    "group": "AI Automation",
+    "title": "AI Email Marketing Automation",
+    "label": "AI Email Workflow Automation",
+    "summary": "Supercharge your email marketing with AI-driven personalization, send-time optimization, and predictive content recommendations.",
+    "includes": [
+      "AI-powered send time optimization",
+      "Dynamic content personalization",
+      "Predictive subject line testing",
+      "Behavioral trigger automation",
+      "Smart segmentation & targeting",
+      "Churn prediction & re-engagement",
+      "Revenue attribution tracking",
+      "A/B testing with AI recommendations"
+    ],
+    "benefits": [
+      {
+        "title": "Higher Open Rates",
+        "body": "AI-optimized send times and subject lines increase open rates by 30-50% on average."
+      },
+      {
+        "title": "Personalization at Scale",
+        "body": "Deliver unique email experiences to each subscriber without manual segmentation work."
+      },
+      {
+        "title": "Revenue Growth",
+        "body": "AI-driven email automation generates 320% more revenue than non-automated email campaigns."
+      }
+    ]
+  },
+  {
+    "slug": "ai-crm-automation",
+    "group": "AI Automation",
+    "title": "AI CRM Automation",
+    "label": "AI CRM Automation",
+    "summary": "Transform your CRM into an intelligent sales engine with AI-powered insights, automated workflows, and predictive analytics.",
+    "includes": [
+      "CRM workflow automation",
+      "AI deal scoring & prioritization",
+      "Automated data entry & enrichment",
+      "Sales forecasting & pipeline analytics",
+      "Customer 360 view & insights",
+      "Task automation & reminders",
+      "Integration with sales tools",
+      "Custom dashboard & reporting"
+    ],
+    "benefits": [
+      {
+        "title": "Smarter Selling",
+        "body": "AI prioritizes your hottest deals and recommends next best actions, helping reps close 25% more deals."
+      },
+      {
+        "title": "Zero Data Entry",
+        "body": "Automatic data capture and enrichment eliminates manual CRM updates — reps spend time selling, not typing."
+      },
+      {
+        "title": "Predictive Insights",
+        "body": "AI forecasting predicts deal outcomes with 85%+ accuracy, enabling better resource allocation."
+      }
+    ]
+  },
+  {
+    "slug": "ai-sales-funnel",
+    "group": "AI Automation",
+    "title": "AI Sales Funnel Automation",
+    "label": "AI Sales Process Automation",
+    "summary": "Build intelligent sales funnels that automatically optimize themselves — from traffic acquisition to conversion and retention.",
+    "includes": [
+      "AI-powered funnel design & optimization",
+      "Dynamic landing page personalization",
+      "Automated A/B testing & winner selection",
+      "Behavioral retargeting automation",
+      "Predictive upsell & cross-sell",
+      "Cart abandonment recovery",
+      "Customer journey mapping & analytics",
+      "Multi-channel funnel orchestration"
+    ],
+    "benefits": [
+      {
+        "title": "Self-Optimizing Funnels",
+        "body": "AI continuously tests and optimizes every funnel stage, improving conversion rates automatically over time."
+      },
+      {
+        "title": "Higher AOV",
+        "body": "Predictive upselling and cross-selling recommendations increase average order value by 20-35%."
+      },
+      {
+        "title": "Full-Funnel Visibility",
+        "body": "Track every customer touchpoint from first click to purchase with AI-powered attribution modeling."
+      }
+    ]
+  },
+  {
+    "slug": "ai-social-media",
+    "group": "AI Automation",
+    "title": "AI Social Media Automation",
+    "label": "AI Social Media Automation",
+    "summary": "Automate your social media presence with AI-powered content scheduling, audience targeting, and performance optimization across all platforms.",
+    "includes": [
+      "AI content generation & scheduling",
+      "Automated post optimization by platform",
+      "Audience analysis & smart targeting",
+      "Sentiment monitoring & brand alerts",
+      "Competitor tracking & benchmarking",
+      "Hashtag research & trend detection",
+      "Automated engagement & responses",
+      "Cross-platform analytics dashboard"
+    ],
+    "benefits": [
+      {
+        "title": "Consistent Presence",
+        "body": "AI ensures your brand posts at optimal times across all platforms — even while you sleep."
+      },
+      {
+        "title": "Smart Content",
+        "body": "AI analyzes top-performing content patterns and generates posts that resonate with your specific audience."
+      },
+      {
+        "title": "Time Savings",
+        "body": "Automate 80% of social media management tasks, freeing your team to focus on strategy and creativity."
+      }
+    ]
+  },
+  {
+    "slug": "ai-customer-support",
+    "group": "AI Automation",
+    "title": "AI Customer Support Automation",
+    "label": "AI Customer Support Automation",
+    "summary": "Transform your customer support with AI-powered ticket routing, automated responses, and intelligent escalation that delights customers.",
+    "includes": [
+      "AI ticket classification & routing",
+      "Automated response generation",
+      "Multi-language support automation",
+      "Knowledge base auto-generation",
+      "Sentiment-based priority escalation",
+      "Self-service portal with AI search",
+      "Customer satisfaction prediction",
+      "Integration with helpdesk platforms"
+    ],
+    "benefits": [
+      {
+        "title": "Faster Resolution",
+        "body": "AI routes tickets to the right agent instantly and suggests solutions, reducing resolution time by 50%."
+      },
+      {
+        "title": "24/7 Coverage",
+        "body": "Automated responses handle common inquiries round the clock, ensuring no customer waits for business hours."
+      },
+      {
+        "title": "Happier Customers",
+        "body": "Faster responses and accurate solutions drive CSAT scores up by 35% on average."
+      }
+    ]
+  },
+  {
+    "slug": "development",
+    "group": "Infrastructure & Data",
+    "title": "Web & Mobile Development",
+    "label": "Web & Mobile Development",
+    "summary": "From MVPs to enterprise platforms, we build performant web and mobile applications using modern stacks and agile methodologies.",
+    "includes": [
+      "Full-stack web and mobile application development",
+      "API design and microservices architecture",
+      "Legacy system modernization",
+      "DevOps pipeline setup (CI/CD)",
+      "Performance optimization and code audits",
+      "UI/UX design and prototyping",
+      "Quality assurance and automated testing",
+      "Ongoing maintenance and support"
+    ],
+    "benefits": []
+  },
+  {
+    "slug": "cloud-solutions",
+    "group": "Infrastructure & Data",
+    "title": "Cloud Solutions",
+    "label": "Cloud Solutions",
+    "summary": "Seamless cloud migration, management, and optimization. We architect resilient multi-cloud environments that scale with your business.",
+    "includes": [
+      "Multi-cloud architecture design (AWS, Azure, GCP)",
+      "Zero-downtime migration strategies",
+      "Auto-scaling and load balancing setup",
+      "Cost optimization and resource monitoring",
+      "Disaster recovery and backup automation",
+      "Containerization with Kubernetes orchestration",
+      "Infrastructure as Code (Terraform, Pulumi)",
+      "24/7 cloud infrastructure monitoring"
+    ],
+    "benefits": []
+  },
+  {
+    "slug": "cybersecurity",
+    "group": "Infrastructure & Data",
+    "title": "Cybersecurity",
+    "label": "Cybersecurity",
+    "summary": "Enterprise-grade security solutions with zero-trust architecture, real-time threat monitoring, and compliance-ready frameworks.",
+    "includes": [
+      "Zero-trust security architecture implementation",
+      "Penetration testing and vulnerability assessments",
+      "SIEM deployment and 24/7 threat monitoring",
+      "SOC 2, ISO 27001 compliance readiness",
+      "Employee security awareness training",
+      "Endpoint detection and response (EDR)",
+      "Data loss prevention (DLP) strategies",
+      "Incident response and forensics"
+    ],
+    "benefits": []
+  },
+  {
+    "slug": "data-analytics",
+    "group": "Infrastructure & Data",
+    "title": "Data Analytics",
+    "label": "Data Analytics",
+    "summary": "Transform raw data into actionable insights with AI-powered analytics, custom dashboards, and predictive modeling.",
+    "includes": [
+      "Data warehouse design and ETL pipelines",
+      "Real-time analytics dashboards",
+      "Machine learning model development",
+      "Business intelligence reporting",
+      "Predictive analytics and forecasting",
+      "Data governance and quality management",
+      "Natural language processing solutions",
+      "Custom data visualization tools"
+    ],
+    "benefits": []
+  }
+]

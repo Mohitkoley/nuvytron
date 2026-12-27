@@ -1,0 +1,214 @@
+[
+  {
+    "slug": "neemans",
+    "title": "Neeman's — 65% More Conversions in 8 Weeks",
+    "summary": "How we diagnosed a leaking checkout funnel for India's leading sustainable footwear brand — and fixed it without a redesign.",
+    "link": "https://neemans.com",
+    "stats": [
+      {
+        "value": "65%",
+        "label": "Conversion Rate Increase"
+      },
+      {
+        "value": "8 wks",
+        "label": "Time to Results"
+      },
+      {
+        "value": "2.1s",
+        "label": "Mobile Load Time"
+      },
+      {
+        "value": "3x",
+        "label": "ROAS on Retargeting"
+      }
+    ],
+    "sections": [
+      {
+        "title": "The Challenge",
+        "body": [
+          "Neeman's is one of India's most recognized DTC footwear brands — known for sustainable materials and premium positioning. They came to us with a specific problem: strong brand awareness, strong product, but a checkout funnel that was bleeding conversions.",
+          "Traffic was healthy. Paid acquisition was running. But the gap between 'add to cart' and 'order placed' was larger than it should be — and nobody could explain exactly why.",
+          "They needed a technical partner who could both diagnose the problem with data and fix it with code. Not just an agency that would run reports and hand them recommendations."
+        ]
+      },
+      {
+        "title": "Our Approach",
+        "body": [
+          "We started with a 2-week audit phase before touching a single line of code.",
+          "Step 1 — Quantitative: GA4 funnel analysis, Hotjar session recordings (200+ sessions reviewed), cart abandonment rate by device type, checkout step drop-off breakdown.",
+          "Step 2 — Finding: 73% of abandoned checkouts happened on mobile at the delivery details step. The form had 7 fields. The tap targets were too small for mid-range Android devices. The page reloaded on address pin change, resetting form state.",
+          "Step 3 — Hypothesis: Three changes would move the needle — reduce form fields, fix tap targets, fix the reload bug on pin change.",
+          "Step 4 — Build and test."
+        ]
+      },
+      {
+        "title": "The Execution",
+        "body": [
+          "We implemented three changes over 3 weeks:",
+          "1. Form consolidation: collapsed 7 fields to 4 by auto-populating city/state from pin code and making the landmark field optional. Delivery instructions moved to a collapsible 'add note' flow.",
+          "2. Mobile UX fixes: rebuilt the delivery form with 48px minimum tap targets, larger input fields, and clear error states. Added inline pin code validation so users knew immediately if delivery was available.",
+          "3. Form state persistence: fixed the page reload issue so entering a new pin code updated city/state without resetting the form. Added session storage so partially filled carts weren't lost on accidental back navigation.",
+          "We also ran a parallel CRO test on the product page — adding a sticky 'Add to Cart' bar on mobile that stays visible as users scroll through reviews and product details."
+        ]
+      },
+      {
+        "title": "The Results",
+        "body": [
+          "Eight weeks after implementation:",
+          "Mobile checkout conversion rate increased by 65%.",
+          "Cart abandonment rate on mobile dropped from 81% to 54%.",
+          "The sticky 'Add to Cart' bar on product pages increased add-to-cart rate by 23%.",
+          "Average checkout time on mobile dropped from 4.2 minutes to 1.8 minutes.",
+          "We also set up a Meta retargeting campaign targeting users who reached checkout but didn't complete — this achieved 3x ROAS in the first month, recovering a significant portion of previously lost revenue."
+        ]
+      },
+      {
+        "title": "What We'd Do Differently",
+        "body": [
+          "We'd run the Hotjar session analysis earlier — we had it installed but weren't reviewing recordings consistently before this engagement. The insight that drove the biggest fix (the form reload bug) came from watching session 47. We should have found it in session 5.",
+          "We'd also set up the retargeting campaign in parallel with the CRO work rather than after. There was a 3-week window between the fix going live and the retargeting launching where we left revenue on the table."
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "shanty",
+    "title": "Shanty — 100K+ Downloads in 6 Months",
+    "summary": "How we took an LGBTQ+ social app from a Figma file to 100,000+ downloads and a 4.6★ Play Store rating — in 6 weeks of development.",
+    "link": "https://play.google.com/store/apps/details?id=com.hernestinc.shanty",
+    "stats": [
+      {
+        "value": "100K+",
+        "label": "Play Store Downloads"
+      },
+      {
+        "value": "4.6★",
+        "label": "Average Rating"
+      },
+      {
+        "value": "6 wks",
+        "label": "MVP Delivery"
+      },
+      {
+        "value": "10K",
+        "label": "Users in Month 2"
+      }
+    ],
+    "sections": [
+      {
+        "title": "The Challenge",
+        "body": [
+          "Hernest Inc. came to us with a clear mission and a tight window. They were building Shanty — an LGBTQ+ social connection app targeting India and Southeast Asia, a market that was massively underserved and hungry for an app that actually understood its users.",
+          "The challenge wasn't just technical. The product had to feel safe before it could feel social. Users in many regions couldn't be open about their identity. The app needed to protect them first, connect them second.",
+          "They had a Figma file, a 6-week window before a planned launch campaign, and a team of two founders. No existing codebase."
+        ]
+      },
+      {
+        "title": "Our Approach",
+        "body": [
+          "We made one decision upfront that changed everything: we built for retention before acquisition.",
+          "Most app founders want features. We pushed back and insisted on getting the core loop right first: sign up → build profile → connect with someone. Everything else went on a post-launch roadmap.",
+          "We also invested week one in user research — talking to 12 people in the target demographic about what safety meant to them in a social app. What we heard shaped the product more than any brief could.",
+          "Key decisions:\n→ Quick-exit feature (one tap to switch to a decoy screen)\n→ Granular privacy controls surfaced during onboarding, not buried in settings\n→ Profile photo upfront in onboarding (A/B tested: +34% 7-day retention)\n→ Community guidelines flow written like a human, not a legal team\n→ Onboarding cut from 9 steps to 4"
+        ]
+      },
+      {
+        "title": "The Execution",
+        "body": [
+          "We shipped the MVP in 6 weeks across iOS and Android using Flutter for shared codebase efficiency. The backend ran on Supabase with real-time messaging via WebSockets.",
+          "Week 1–2: Core architecture, auth, onboarding flow, safety features\nWeek 3–4: Profile system, matching algorithm, messaging\nWeek 5: Push notifications (tested 4 strategies), App Store assets, QA\nWeek 6: Soft launch, monitoring, rapid bug fixes",
+          "The hardest part wasn't code — it was the moderation system. We built a reporting flow and content moderation queue that the founders could manage manually at launch, with clear hooks for automated moderation as they scaled.",
+          "We also optimized ASO (App Store Optimisation) — screenshots, description, keywords — before submitting. This is something most dev shops don't touch."
+        ]
+      },
+      {
+        "title": "The Results",
+        "body": [
+          "Shanty launched on schedule. Within 60 days it had 10,000 active users. Within 6 months: 100,000+ downloads and a 4.6★ rating on the Play Store.",
+          "The notification strategy we built — context-aware timing based on when similar users were active — delivered 2.3x higher open rates than the industry standard fixed-time approach.",
+          "The onboarding conversion rate (install → completed profile) hit 68% — significantly above the social app category average of 40–50%.",
+          "The safety features we pushed for became one of the most-mentioned elements in positive reviews."
+        ]
+      },
+      {
+        "title": "What We'd Do Differently",
+        "body": [
+          "We'd instrument analytics from day one. We were retrofitting Mixpanel events in week 5, which left a gap in early behavioural data. Amplitude or Mixpanel on day one — always.",
+          "We'd also allocate a full week to ASO before submission rather than treating it as a last-day task. The first week's organic installs were lower than they should have been because of this.",
+          "The moderation system we built manually was the right call for launch — but we'd design the automated moderation hooks earlier so scaling it was less painful at the 50K user mark."
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "logistifie",
+    "title": "Logistifie — Global Fleet Automation",
+    "summary": "How we replaced WhatsApp groups and spreadsheets with a real-time dispatch platform — saving 30+ hours per week across a global fleet operation.",
+    "link": "https://logistifie.com",
+    "stats": [
+      {
+        "value": "30+",
+        "label": "Hours Saved Per Week"
+      },
+      {
+        "value": "Global",
+        "label": "Fleet Coverage"
+      },
+      {
+        "value": "Real-time",
+        "label": "Dispatch Tracking"
+      },
+      {
+        "value": "3 mos",
+        "label": "Full Platform Delivery"
+      }
+    ],
+    "sections": [
+      {
+        "title": "The Challenge",
+        "body": [
+          "Logistifie came to us with a logistics coordination problem that was killing their operations team's productivity. They were managing a global fleet — drivers, dispatchers, and customers across multiple time zones — using a patchwork of WhatsApp groups, spreadsheets, and phone calls.",
+          "Dispatch assignments were manual. Status updates were verbal. Billing required manually cross-referencing 3 spreadsheets. Customer ETAs were estimates at best.",
+          "They needed a unified dispatch platform: one place where dispatchers could manage jobs, drivers could get assignments and update status, and customers could track in real time."
+        ]
+      },
+      {
+        "title": "Our Approach",
+        "body": [
+          "We started with a 2-day discovery session with the operations team — watching dispatchers work for a full shift. This was more valuable than any brief.",
+          "What we saw: dispatchers spent 40% of their time on status calls (\"where are you?\"). Drivers spent 20 minutes per job on paperwork that could be digital. Billing was done on Fridays by manually reconciling three sources of truth.",
+          "Architecture decisions:\n→ Web platform for dispatchers (React + Supabase real-time)\n→ Mobile app for drivers (Flutter, offline-first for poor connectivity)\n→ Customer tracking portal (lightweight, shareable link per job)\n→ Automated billing generation from completed jobs",
+          "We chose Supabase for real-time subscriptions — dispatchers needed to see driver locations and status updates without refreshing."
+        ]
+      },
+      {
+        "title": "The Execution",
+        "body": [
+          "We delivered in 3 phases over 12 weeks:",
+          "Phase 1 (Weeks 1–4): Core dispatch board, job creation, driver assignment, real-time status updates. Dispatchers could see all active jobs on a board view and assign/reassign with drag-and-drop.",
+          "Phase 2 (Weeks 5–8): Driver mobile app — job queue, navigation integration, status updates (en route → arrived → completed), digital proof of delivery (photo + signature capture), offline sync for connectivity gaps.",
+          "Phase 3 (Weeks 9–12): Customer tracking portal, automated billing PDF generation, reporting dashboard (jobs completed, on-time rate, driver utilization), admin tools.",
+          "The hardest engineering problem was offline sync. Drivers in some regions had unreliable connectivity. We built a queue-based sync system that stored actions locally and pushed them when connectivity returned — without creating conflicts on the server."
+        ]
+      },
+      {
+        "title": "The Results",
+        "body": [
+          "The platform went live for the full fleet in week 13.",
+          "Status calls dropped by 80% in the first week. Dispatchers went from spending 40% of their time on phone calls to under 8%.",
+          "Driver paperwork time dropped from 20 minutes per job to under 3 minutes with digital proof of delivery.",
+          "Billing, which previously took half a day every Friday, now generates automatically at job completion. The finance team reclaimed 30+ hours per week.",
+          "Customer satisfaction scores increased as tracking links replaced vague ETAs.",
+          "The platform now runs Logistifie's global operations and has been extended to support their partner fleet in Southeast Asia."
+        ]
+      },
+      {
+        "title": "What We'd Do Differently",
+        "body": [
+          "We'd build the reporting dashboard in Phase 1, not Phase 3. Dispatchers and managers wanted visibility into data from day one — we delivered it too late and they were running the platform blind for 8 weeks.",
+          "We'd also design the driver app for the worst-case device earlier. We discovered mid-way through Phase 2 that some drivers were using Android devices from 2018 with 1GB RAM. We had to optimize the app more aggressively than planned. Device testing on a wider range of hardware should happen in week 1."
+        ]
+      }
+    ]
+  }
+]
