@@ -4,3 +4,8 @@
 
 [build.environment]
   NODE_VERSION = "22"
+
+# Declared explicitly because this site was created before it was a Next.js
+# project, so Netlify does not add the runtime on its own.
+[[plugins]]
+  package = "@netlify/plugin-nextjs"
